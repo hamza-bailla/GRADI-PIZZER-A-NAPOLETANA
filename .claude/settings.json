@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p assets/img)",
+      "Bash(cp \"images/logo.png\" \"assets/img/logo.png\")",
+      "Bash(cp \"images/exterieur.png\" \"assets/img/exterior.png\")",
+      "Bash(cp \"images/interieur.png\" \"assets/img/interior.png\")",
+      "Bash(cp \"images/team.png\" \"assets/img/team.png\")",
+      "Bash(node --check assets/js/app.js)",
+      "Bash(node --check assets/js/data.js)",
+      "PowerShell(Start-Process \"C:\\\\Users\\\\dell\\\\Desktop\\\\GRADI PIZZER�A NAPOLETANA\\\\index.html\")",
+      "PowerShell(\"Opened in default browser\")",
+      "Bash(curl -sIL \"https://maps.app.goo.gl/2M5AToisYqJtAvTs9\")",
+      "Bash(curl -s \"https://nominatim.openstreetmap.org/reverse?format=json&lat=28.0516152&lon=-16.7193338&zoom=18&addressdetails=1\" -H \"User-Agent: gradi-site/1.0\")",
+      "Bash(python -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(d.get\\('display_name','?'\\)\\)\")"
+    ]
+  }
+}
